@@ -135,7 +135,7 @@ data "aws_ami" "ubuntu" {
 
 resource "aws_instance" "web" {
   ami = "ami-042eb5cb1e8a49ba4"
-  instance_type = "t3.micro"
+  instance_type = "t4g.micro"
 
   subnet_id = "subnet-0a6a0ab24c8cf51ad"
   vpc_security_group_ids = ["sg-08c81ef681f1d1e23"]

@@ -138,7 +138,7 @@ resource "aws_instance" "web" {
   instance_type = "t4g.micro"
 
   subnet_id = aws_subnet.public_subnets["public_subnet_1"].id
-  vpc_security_group_ids = ["sg-08c81ef681f1d1e23"]
+  vpc_security_group_ids = [aws_vpc.vpc.default_security_group_id]
 
   tags = {
   "Identity" = "My web server"
